@@ -6,26 +6,27 @@ packs, and bridges `AGENTS.md` instructions into `CLAUDE.md`.
 
 ## Current Version / State
 - Version: 0.1.0
-- State: Initial launch in progress
+- State: Launched on GitHub and GitHub Pages
 
 ## Collaboration Status
 - lead: Codex
 - executor: Codex
-- phase: implementation
+- phase: completed
 - handoff_ready: false
 - next_owner:
 - final_owner: Codex
-- updated_at: 2026-07-03T12:45:00+09:00
+- updated_at: 2026-07-03T12:55:00+09:00
 
 ## Recent Changes
 | Date | Change | Owner |
 |------|--------|-------|
+| 2026-07-03 | Published repository and enabled GitHub Pages. | Codex |
 | 2026-07-03 | Researched top GitHub enhancement request and started AGENTS.md Bridge. | Codex |
 
 ## Next Steps
-- [ ] Run tests and CLI checks
-- [ ] Create GitHub repository and push
-- [ ] Enable GitHub Pages for `docs/`
+- [x] Run tests and CLI checks
+- [x] Create GitHub repository and push
+- [x] Enable GitHub Pages for `docs/`
 
 ## Current Problems
 None
@@ -34,9 +35,9 @@ None
 - from: Codex
 - to:
 - branch: main
-- commit:
-- summary: Initial AGENTS.md Bridge implementation in progress.
-- tests:
+- commit: d55ef8d plus final status/docs update
+- summary: Built and launched AGENTS.md Bridge after researching the top GitHub enhancement request.
+- tests: `npm test`, `npm run check`, local docs HTTP 200, GitHub Pages HTTP 200
 
 ## File Layout
 - `bin/agentsmd.js`: CLI entrypoint
@@ -52,3 +53,5 @@ None
 ## Deploy / Release Method
 - Push `main` to GitHub.
 - Configure GitHub Pages source to `main` branch `/docs`.
+- Repository: https://github.com/Junjijii/agents-md-bridge
+- Pages: https://junjijii.github.io/agents-md-bridge/

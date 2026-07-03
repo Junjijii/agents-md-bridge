@@ -8,10 +8,10 @@ It was built from a live GitHub demand signal: the top open enhancement request
 in `anthropics/claude-code` asks for `AGENTS.md` support and had 5,591 reactions
 when researched on 2026-07-03.
 
-## Install
+## Install From GitHub
 
 ```bash
-npm install -g agents-md-bridge
+npm install -g github:Junjijii/agents-md-bridge
 ```
 
 For local development:
@@ -58,8 +58,11 @@ Creates or updates:
 
 ## Web Demo
 
-The GitHub Pages demo lives in `docs/` and mirrors the validation, bridge, and
-pack output locally in the browser.
+The GitHub Pages demo lives at:
+
+https://junjijii.github.io/agents-md-bridge/
+
+It mirrors the validation, bridge, and pack output locally in the browser.
 
 ## Research
 
