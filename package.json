@@ -1,0 +1,31 @@
+{
+  "name": "agents-md-bridge",
+  "version": "0.1.0",
+  "description": "AGENTS.md discovery, validation, packing, and Claude bridge tooling.",
+  "type": "module",
+  "bin": {
+    "agentsmd": "./bin/agentsmd.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "npm test && node bin/agentsmd.js validate . && node bin/agentsmd.js pack . --json > /tmp/agents-md-bridge-pack.json"
+  },
+  "keywords": [
+    "agents.md",
+    "claude",
+    "codex",
+    "ai-agents",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}

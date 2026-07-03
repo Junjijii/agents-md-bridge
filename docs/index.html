@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AGENTS.md Bridge</title>
+    <meta
+      name="description"
+      content="Validate, preview, and bridge AGENTS.md instructions into Claude-compatible context."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace" aria-label="AGENTS.md Bridge workbench">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">AGENTS.md Bridge</p>
+            <h1>Portable agent instructions, checked before commit.</h1>
+          </div>
+          <a class="repo-link" href="https://github.com/Junjijii/agents-md-bridge">GitHub</a>
+        </header>
+
+        <div class="panels">
+          <section class="editor-pane" aria-label="AGENTS.md editor">
+            <div class="pane-head">
+              <span>AGENTS.md</span>
+              <button id="loadSample" type="button">Sample</button>
+            </div>
+            <textarea id="agentsInput" spellcheck="false"></textarea>
+          </section>
+
+          <section class="result-pane" aria-label="Bridge output">
+            <div class="pane-head">
+              <span>Output</span>
+              <div class="segmented" role="tablist" aria-label="Output mode">
+                <button class="mode active" type="button" data-mode="validate">Validate</button>
+                <button class="mode" type="button" data-mode="claude">Claude</button>
+                <button class="mode" type="button" data-mode="pack">Pack</button>
+              </div>
+            </div>
+            <pre id="output"></pre>
+          </section>
+        </div>
+
+        <section class="command-band" aria-label="CLI commands">
+          <div>
+            <span class="label">CLI</span>
+            <code>npm install -g agents-md-bridge</code>
+          </div>
+          <div>
+            <span class="label">Bridge</span>
+            <code>agentsmd sync-claude .</code>
+          </div>
+          <div>
+            <span class="label">Check</span>
+            <code>agentsmd validate .</code>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
